@@ -29,7 +29,7 @@ vim.filetype.add({
   pattern = {
     [".*/group_vars/.*%.ya?ml"] = "yaml.ansible",
     [".*/host_vars/.*%.ya?ml"] = "yaml.ansible",
-    [".*/playbooks/.*%.ya?ml"] = "yaml.ansible",
+    [".*/playbooks/[^/]+.*%.ya?ml"] = "yaml.ansible",
     [".*/tasks/.*%.ya?ml"] = "yaml.ansible",
     [".*/handlers/.*%.ya?ml"] = "yaml.ansible",
     [".*/roles/[^/]+/defaults/.*%.ya?ml"] = "yaml.ansible",

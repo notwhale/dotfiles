@@ -15,11 +15,11 @@ if vim.o.cmdheight == 0 then
 end
 
 -- command-line autocompletion (:h cmdline-autocompletion)
-vim.api.nvim_create_autocmd("CmdlineChanged", {
-  group = vim.api.nvim_create_augroup("cmdline_completion", { clear = true }),
-  pattern = "[/:?]",
-  command = "lua vim.fn.wildtrigger()",
-})
+-- vim.api.nvim_create_autocmd("CmdlineChanged", {
+--   group = vim.api.nvim_create_augroup("cmdline_completion", { clear = true }),
+--   pattern = "[/:?]",
+--   command = "lua vim.fn.wildtrigger()",
+-- })
 
 -- Scratchpad: autosave notes while editing in the scratch dir
 local scratch = vim.fs.normalize(vim.fn.expand("~/scratchpad"))

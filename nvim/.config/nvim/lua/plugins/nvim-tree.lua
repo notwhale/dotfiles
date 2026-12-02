@@ -1,7 +1,3 @@
--- nvim-tree.lua — file explorer.
--- side = "right": tree column on the right;
--- preserve_window_proportions = true: editor windows keep their size when the
--- tree opens/closes, so code does not shift.
 require("nvim-tree").setup({
   view = {
     -- side = "right",
@@ -15,4 +11,4 @@ require("nvim-tree").setup({
 })
 
 vim.keymap.set("n", "<leader>e", "<cmd>NvimTreeToggle<cr>", { desc = "Explorer: Toggle (right)" })
-vim.keymap.set("n", "<leader>E", "<cmd>NvimTreeFocus<cr>", { desc = "Explorer: Focus tree" })
+vim.keymap.set("n", "<leader>E", "<cmd>NvimTreeFindFileToggle<cr>", { desc = "Explorer: Find file toggle" })

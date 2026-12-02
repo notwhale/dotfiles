@@ -7,14 +7,6 @@ require('gitsigns').setup({
     changedelete = { text = '▎' },
     untracked    = { text = '▎' },
   },
-  -- defaults: add/change='┃', delete='▁', topdelete='▔', changedelete='~', untracked='┆'
-  --
-  -- signcolumn         = true,  -- default:
-  -- numhl              = false,
-  -- linehl             = false,
-  -- show_deleted       = false,
-  -- current_line_blame = false,
-  -- word_diff          = false,
   on_attach = function(bufnr)
     local gs = package.loaded.gitsigns
 

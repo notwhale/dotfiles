@@ -25,9 +25,9 @@ typeset -U PATH path  # dedupe: tmux re-sources this with an inherited PATH
 # FZF: fd backends only when fd exists (legacy machines may lack it too),
 # otherwise fzf falls back to its built-in find-based commands.
 if command -v fd >/dev/null; then
-  export FZF_DEFAULT_COMMAND="fd --hidden --strip-cwd-prefix --exclude .git --exclude node_modules --exclude vendor --exclude dist --exclude target --exclude .terraform"
+  export FZF_DEFAULT_COMMAND="fd --hidden --strip-cwd-prefix --exclude .git --exclude .cache --exclude .venv --exclude node_modules --exclude dist --exclude target"
   export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
-  export FZF_ALT_C_COMMAND="fd --type=d --hidden --strip-cwd-prefix --exclude .git"
+  export FZF_ALT_C_COMMAND="fd --type=d --hidden --strip-cwd-prefix --exclude .git --exclude .cache --exclude .venv"
 fi
 
 # gruvbox palette, keeps shell fzf in sync with tmux/nvim

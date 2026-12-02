@@ -4,6 +4,10 @@ format = """
 $directory\
 $git_branch\
 $git_status\
+$git_state\
+$git_metrics\
+$python\
+$docker_context\
 $line_break$character"""
 
 # $username\
